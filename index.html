@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>โปรแกรมคำนวณดอกเบี้ย</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-content">
+        <div class="container">
+            <img src="https://www.wewyn.com/asset/images/imageStock/myImages/5660/%E0%B8%84%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%93%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%A2%E0%B8%B7%E0%B8%A1_%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%84%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88_769359.png" alt="สูตร-ตัวอย่าง" class="styled-image">
+        <div class="card">
+            <h2 class="title2">โปรแกรมคำนวณดอกเบี้ย</h2>
+            <h3>💰 คำนวณดอกเบี้ย</h3>
+            <select id="interest-type" style="width: 100%; padding: 10px; margin: 10px 0; border-radius: 8px;">
+                <option value="simple">ดอกเบี้ยคงที่ (Simple)</option>
+                <option value="compound">ดอกเบี้ยทบต้น (Compound)</option>
+            </select>
+            <input type="number" id="principal" placeholder="เงินต้น (บาท)">
+            <input type="number" id="rate" placeholder="ดอกเบี้ย (%) ต่อปี">
+            <input type="number" id="time" placeholder="ระยะเวลา (ปี)">
+            <button onclick="calculate()">คำนวณเลย</button>
+            <div id="result"></div>
+        </div>
+        </div>
+        <div class="card" id="game-section" style="margin-top: 20px; border: 2px dashed #2fb62d;">
+        <h3>🎮 เกมทายดอกเบี้ย</h3>
+        <p id="game-question">กดปุ่มเริ่มเกมเพื่อสุ่มโจทย์</p>
+        <input type="number" id="user-guess" placeholder="ทายดอกเบี้ยที่ได้?">
+        <button onclick="checkGuess()" style="background-color: #ff9800;">ส่งคำตอบ</button>
+        <button onclick="startGame()" style="background-color: #6c757d; margin-top: 5px;">สุ่มโจทย์ใหม่</button>
+        <div id="game-feedback" style="margin-top: 10px; font-weight: bold;"></div>
+        <p>คะแนนสะสม: <span id="score">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
